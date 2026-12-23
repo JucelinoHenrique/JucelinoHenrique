@@ -1,6 +1,6 @@
 <h1 align="center">Jucelino Henrique | Desenvolvedor FullStack</h1>
 <p align="center">
-  <strong>Estudante de Ciência da Computação (5º Semestre) | Foco em Soluções Escaláveis e Performance</strong>
+  <strong>Estudante de Ciência da Computação (8º Semestre) | Foco em Soluções Escaláveis e Performance</strong>
 </p>
 
 <p align="center">
